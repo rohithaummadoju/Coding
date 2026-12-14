@@ -75,6 +75,7 @@
 | [0076-minimum-window-substring](https://github.com/rohithaummadoju/Coding/tree/master/0076-minimum-window-substring) |
 | [0142-linked-list-cycle-ii](https://github.com/rohithaummadoju/Coding/tree/master/0142-linked-list-cycle-ii) |
 | [0205-isomorphic-strings](https://github.com/rohithaummadoju/Coding/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/rohithaummadoju/Coding/tree/master/0242-valid-anagram) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rohithaummadoju/Coding/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Linked List
 |  |
@@ -158,6 +159,7 @@
 | [0049-group-anagrams](https://github.com/rohithaummadoju/Coding/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/rohithaummadoju/Coding/tree/master/0076-minimum-window-substring) |
 | [0205-isomorphic-strings](https://github.com/rohithaummadoju/Coding/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/rohithaummadoju/Coding/tree/master/0242-valid-anagram) |
 | [3407-substring-matching-pattern](https://github.com/rohithaummadoju/Coding/tree/master/3407-substring-matching-pattern) |
 ## Database
 |  |
@@ -227,6 +229,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/rohithaummadoju/Coding/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/rohithaummadoju/Coding/tree/master/0148-sort-list) |
+| [0242-valid-anagram](https://github.com/rohithaummadoju/Coding/tree/master/0242-valid-anagram) |
 ## Merge Sort
 |  |
 | ------- |
