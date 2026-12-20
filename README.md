@@ -62,6 +62,7 @@
 | [0169-majority-element](https://github.com/rohithaummadoju/Coding/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/rohithaummadoju/Coding/tree/master/0198-house-robber) |
 | [0347-top-k-frequent-elements](https://github.com/rohithaummadoju/Coding/tree/master/0347-top-k-frequent-elements) |
+| [0485-max-consecutive-ones](https://github.com/rohithaummadoju/Coding/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/rohithaummadoju/Coding/tree/master/0704-binary-search) |
 | [1472-design-browser-history](https://github.com/rohithaummadoju/Coding/tree/master/1472-design-browser-history) |
 | [2029-stone-game-ix](https://github.com/rohithaummadoju/Coding/tree/master/2029-stone-game-ix) |
